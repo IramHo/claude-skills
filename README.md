@@ -4,7 +4,7 @@ A Claude Code plugin that turns a slide deck into an animated, narrated movie. I
 
 ## Install
 
-You need access to this private repository and a working `git` login for GitHub. In Claude Code:
+In Claude Code:
 
 ```
 /plugin marketplace add IramHo/claude-skills
