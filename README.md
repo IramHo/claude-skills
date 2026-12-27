@@ -37,6 +37,6 @@ Export it, or put it in `.env` inside the movie project. Never commit it. HeyGen
 | `skills/deck-to-movie/template/` | The movie project: scenes, narration, checks, HeyGen client |
 | `skills/deck-to-movie/references/` | Storyboard format and HeyGen notes |
 
-## License note
+## License
 
-Remotion is free for individuals and small companies; larger companies need a paid license. Check [remotion.dev/license](https://www.remotion.dev/license) before company use.
+[MIT](LICENSE). This covers the code in this repository, not Remotion, which has its own license. Remotion is free for individuals and small companies; larger companies need a paid license. Check [remotion.dev/license](https://www.remotion.dev/license) before company use.
