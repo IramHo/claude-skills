@@ -1,0 +1,8 @@
+{
+  "name": "product-spec",
+  "description": "Write and iterate a product spec: what to deliver, not how, with screenshots of today's screens and numbered open questions.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "skills": ["./"],
+  "author": {"name": "IramHo"}
+}

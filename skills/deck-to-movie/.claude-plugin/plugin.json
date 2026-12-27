@@ -1,7 +1,8 @@
 {
   "name": "deck-to-movie",
   "description": "Turn a slide deck into an animated movie with a synced voice-over, using Remotion and HeyGen speech.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
+  "skills": ["./"],
   "author": {"name": "IramHo"}
 }
