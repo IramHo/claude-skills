@@ -1,0 +1,29 @@
+{
+  "name": "deck-movie",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "heygen": "node tools/heygen/cli.ts",
+    "narrate": "node tools/narrate.ts",
+    "check": "tsc --noEmit && node tools/check.ts",
+    "stills": "node tools/stills.ts",
+    "render": "node tools/check.ts --final && remotion render src/index.ts MainComposition out/movie.mp4 --codec=h264 --crf=24",
+    "share": "node tools/share.ts"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "@remotion/transitions": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  }
+}

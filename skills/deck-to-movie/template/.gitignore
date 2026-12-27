@@ -1,0 +1,5 @@
+node_modules/
+out/
+.env
+public/vo/*.m4a
+public/vo/cache.json

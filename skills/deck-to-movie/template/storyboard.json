@@ -1,0 +1,34 @@
+{
+  "title": "Sample movie",
+  "lang": "en",
+  "dir": "ltr",
+  "labels": {"section": "Part", "about": "In this part", "new": "New"},
+  "sections": ["Getting started", "Results"],
+  "beats": [
+    {
+      "kind": "title", "title": "From deck to movie", "subtitle": "A sample storyboard. Replace it with your own.",
+      "narration": ["Welcome. This sample shows every kind of scene."]
+    },
+    {
+      "kind": "toc", "title": "What you will see",
+      "narration": ["The movie has two parts.", "Getting started.", "And results."]
+    },
+    {
+      "kind": "feature", "section": 0, "isNew": true, "title": "A feature scene", "subtitle": "Screenshots on one side, points on the other.",
+      "about": "What the viewer is about to see, in one sentence.",
+      "points": [{"text": "Each point appears with its own line"}, {"text": "The key point is highlighted", "strong": true}],
+      "narration": ["A feature scene explains one screen.", "Each point appears as it is spoken.", "The most important one stands out."]
+    },
+    {
+      "kind": "steps", "section": 0, "title": "How it works", "about": "Three steps, in order.",
+      "points": [{"text": "Read the deck"}, {"text": "Record the narration"}, {"text": "Render the movie"}],
+      "narration": ["It works in three steps.", "Read the deck.", "Record the narration.", "And render the movie."]
+    },
+    {
+      "kind": "stats", "section": 1, "title": "In numbers",
+      "stats": [{"value": 5, "label": "scene types"}, {"value": 60, "suffix": " fps", "label": "smooth motion"}],
+      "narration": ["Numbers count up on screen.", "Five scene types.", "At sixty frames per second."]
+    },
+    {"kind": "title", "title": "Good luck!", "narration": ["That is all. Good luck!"]}
+  ]
+}
